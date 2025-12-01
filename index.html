@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard UI</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f4f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 90%;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            padding-bottom: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .main {
+            display: flex;
+            margin-top: 20px;
+        }
+
+        .left {
+            width: 200px;
+            padding-right: 20px;
+            border-right: 1px solid #eee;
+        }
+
+        .left a {
+            display: flex;
+            padding: 10px 15px;
+            margin: 8px 0;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #333;
+            font-size: 16px;
+        }
+
+        .left a.Dashboard {
+            background: rgb(232, 239, 255);
+            color: rgb(47, 98, 255);
+            font-weight: 600;
+        }
+
+        .content {
+            padding-left: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        .card h3 {
+            margin: 0 0 10px;
+            font-size: 20px;
+        }
+
+        .more {
+            position: absolute;
+            margin-left: 320px;
+            background: rgb(243, 244, 246);
+            border: none;
+            padding: 6px 12px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="nav">
+            <span>Logo</span>
+            <span>Profile</span>
+        </div>
+
+        <div class="main">
+
+            <div class="left">
+                <a href="">Home</a>
+                <a class="Dashboard" href="">Dashboard</a>
+                <a href="">Settings</a>
+                <a href="">About</a>
+                <a href="">Contact</a>
+            </div>
+
+            <div class="content">
+                <div class="cards">
+
+                    <div class="card">
+                        <button class="more">More</button>
+                        <h3>Card 1</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    </div>
+
+                    <div class="card">
+                        <button class="more">More</button>
+                        <h3>Card 2</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    </div>
+
+                    <div class="card">
+                        <button class="more">More</button>
+                        <h3>Card 3</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    </div>
+
+                    <div class="card">
+                        <button class="more">More</button>
+                        <h3>Card 4</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
